@@ -36,5 +36,4 @@ client.on("guildMemberUpdate", async (oldMember, newMember) => {
   }
 });
 
-client.login("MTQ1MTA1MDc0ODYyNzY0ODY5NA.GV0y6V.bj-2roJ9XEPRpH0Dn66SZgfxuPnZyjykon4R00");
 
